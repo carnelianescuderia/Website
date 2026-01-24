@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O que é STEM Racing? | Carnelian Escuderia</title>
+    <meta name="description" content="Entenda o torneio STEM Racing.">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.cdnfonts.com/css/lufga" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="antialiased bg-white relative">
+    
+    <div class="bg-pattern-orange"></div>
+
+    <nav class="fixed w-full z-50 header-gradient border-b border-orange-500/30 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center cursor-pointer">
+                    <a href="index.html">
+                        <img src="Logo-Branca.png" alt="Carnelian Logo" class="h-8 md:h-10 hover:opacity-90 transition">
+                    </a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-white font-bold px-3 py-2 text-sm uppercase tracking-wide hover:opacity-80 transition">Início</a>
+                        <a href="index.html" class="text-white/90 hover:text-white px-3 py-2 text-sm font-medium transition">Sobre</a>
+                        <a href="index.html" class="text-white/90 hover:text-white px-3 py-2 text-sm font-medium transition">Conquistas</a>
+                        <a href="index.html" class="text-white/90 hover:text-white px-3 py-2 text-sm font-medium transition">Time</a>
+                        <a href="parceiro.html" class="text-white/90 hover:text-white px-3 py-2 text-sm font-medium transition border border-white/30 hover:bg-white/10">Seja Parceiro</a>
+                        <a href="stemracing.html" class="bg-white text-[#ff7f00] px-4 py-2 font-bold text-sm hover:bg-gray-100 transition btn-sharp">STEM Racing</a>
+                    </div>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-white hover:text-gray-200 focus:outline-none">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-[#ff7f00] border-t border-white/20 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="index.html" class="block text-white font-bold px-3 py-3 text-lg border-b border-white/10">Início</a>
+                <a href="index.html" class="block text-white hover:bg-white/10 px-3 py-3 text-lg font-medium">Sobre</a>
+                <a href="index.html" class="block text-white hover:bg-white/10 px-3 py-3 text-lg font-medium">Conquistas</a>
+                <a href="index.html" class="block text-white hover:bg-white/10 px-3 py-3 text-lg font-medium">Time</a>
+                <a href="parceiro.html" class="block text-white hover:bg-white/10 px-3 py-3 text-lg font-medium bg-white/10">Seja Parceiro</a>
+                <a href="stemracing.html" class="block text-white font-bold bg-white/20 px-3 py-3 text-lg mt-2">STEM Racing</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex items-center justify-center relative overflow-hidden bg-[#070707]">
+        <div class="absolute inset-0 z-0">
+             <video autoplay loop muted playsinline class="w-full h-full object-cover">
+                <source src="stemracingvideo.mp4" type="video/mp4">
+            </video>
+            <div class="absolute inset-0 bg-black/80"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 text-center relative z-10 pt-20">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white uppercase tracking-tight mb-6 reveal active">STEM Racing</h1>
+            <p class="text-gray-300 max-w-2xl mx-auto text-xl reveal font-light mb-10">
+                Levando o empreendedorismo para as escolas através da <span class="text-[#ff7f00] font-bold">velocidade</span>.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-6 mt-8 reveal">
+                <a href="#conteudo" class="btn-sharp px-10 py-4 bg-gradient-brand text-white font-bold shadow-lg hover:shadow-orange-500/50 hover:brightness-110">
+                    Saiba Mais
+                </a>
+                <a href="https://www.stemracing.com/" target="_blank" class="btn-sharp px-10 py-4 border-2 border-white text-white font-bold hover:bg-white hover:text-[#070707] transition-colors">
+                    Site Oficial
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="conteudo" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                
+                <div class="space-y-8">
+                    <div class="reveal">
+                        <h2 class="text-3xl font-bold text-[#070707] mb-4 uppercase">O Torneio</h2>
+                        <div class="w-16 section-divider mb-6"></div>
+                        <p class="text-gray-600 leading-relaxed">
+                            A STEM Racing é um torneio global que utiliza Ciência, Tecnologia, Engenharia e Matemática. 
+                            O objetivo é desafiar estudantes a criar sua própria Escuderia, funcionando como uma mini-empresa.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 gap-6 reveal">
+                        <div class="flex items-start">
+                            <div class="bg-gray-100 p-3 mr-4 text-[#ff7f00]"><i data-lucide="ruler" class="w-6 h-6"></i></div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Engenharia</h4>
+                                <p class="text-sm text-gray-500">Modelagem 3D, usinagem CNC e outras técnicas para projetar o carro.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-gray-100 p-3 mr-4 text-[#ff7f00]"><i data-lucide="briefcase" class="w-6 h-6"></i></div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Gestão</h4>
+                                <p class="text-sm text-gray-500">Patrocínios, marketing e identidade visual.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative h-96 bg-gray-900 reveal card-sharp">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <p class="text-gray-500 text-sm">vou por algum video aq</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-24 reveal">
+                <h2 class="text-3xl font-bold text-center text-[#070707] mb-12 uppercase">Avaliação</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-gray-50 p-8 border-t-4 border-[#ff7f00] hover:shadow-lg transition">
+                        <h3 class="text-xl font-bold mb-3">01. Pista</h3>
+                        <p class="text-gray-600 text-sm">Tempo de reação + Tempo de corrida.</p>
+                    </div>
+                    <div class="bg-gray-50 p-8 border-t-4 border-[#ff7f00] hover:shadow-lg transition">
+                        <h3 class="text-xl font-bold mb-3">02. Portfólios</h3>
+                        <p class="text-gray-600 text-sm">Documentação técnica rigorosa.</p>
+                    </div>
+                    <div class="bg-gray-50 p-8 border-t-4 border-[#ff7f00] hover:shadow-lg transition">
+                        <h3 class="text-xl font-bold mb-3">03. Apresentação</h3>
+                        <p class="text-gray-600 text-sm">Apresentando nosso projeto em inglês.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#070707] text-white py-16 border-t-4 border-[#ff7f00] relative z-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div>
+                    <img src="Logo-Branca.png" alt="Carnelian" class="h-8 mb-6">
+                    <p class="text-gray-500 text-sm leading-relaxed">Carnelian Escuderia.<br>SESI Governador Valadares, MG.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-[#ff7f00] uppercase">Navegação</h4>
+                    <ul class="space-y-2 text-gray-500 text-sm">
+                       <li><a href="#home" class="hover:text-white transition">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-white transition">Sobre</a></li>
+                        <li><a href="#time" class="hover:text-white transition">Time</a></li>
+                        <li><a href="parceiro.html" class="hover:text-white transition font-bold text-[#ff7f00]">Seja Parceiro</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-[#ff7f00] uppercase">Redes</h4>
+                    <div class="flex space-x-4">
+                        <a href="https://instagram.com/carnelianteam" target="_blank" class="text-gray-500 hover:text-[#ff7f00] transition transform hover:scale-110"><i data-lucide="instagram"></i></a>
+                        <a href="https://tiktok.com/@carnelianteam" target="_blank" class="text-gray-500 hover:text-[#ff7f00] transition transform hover:scale-110"><i data-lucide="video"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-900 mt-12 pt-8 text-center text-gray-700 text-xs uppercase tracking-widest">
+                &copy; 2026 Carnelian Escuderia. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => { menu.classList.toggle('hidden'); });
+
+        const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
