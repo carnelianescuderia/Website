@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnelian Escuderia | STEM Racing & Inovação</title>
+    <meta name="description"
+        content="Carnelian Escuderia - Equipe de STEM Racing referência na escola SESI - GV. Levando a Formula1 para as escolas com empreededorismo, engenharia e inovação!">
+    <meta property="og:title" content="Carnelian Escuderia">
+    <meta name="keyword"
+        content="STEM Racing, STEM, Formula1, F1, Carros, Educação, Escolas, Social, ONG, Automobilismo, Tecnologia, Engenharia, Mecânico, Gestão, Financeiro, Marketing, Marketing Digital, Social Media, Competição, Robótica, Robos, Peças, CNC, Programação, Campeão, Governador Valadares, Minas Gerais, Brasil, Equipes de Robótica, Equipes de STEM Racing, Empresas, qual a melhor equipe de robótica, qual a melhor equipe de stem racing, melhor do brasil, campeão nacional, governador valadares, escola sesi, sesi, time, esportes, celular, computador, torneio, como participar do torneio de robótica, alpha escuderia, scuderia, turbon, black cygnus, fato apurado, diario rio doce, globo, pacce scuderia, Turbon, Gear One, Lunar Racing, Evolut1ion, Turma do Bob, First Lego League, Lego, Max Verstappen, Lewis Hamilton">
+    <meta name="author"
+        content="CARNELIAN ESCUDERIA, Carnelian Escuderia, Carnelian, Turbon, turbon, Black Cygnus, Pacce, Alpha Escuderia">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://carnelianescuderia.vercel.app/">
+
+    <meta property="og:image" content="Gradiente.jpg">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.cdnfonts.com/css/lufga" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+</head>
+
+<body class="antialiased bg-white relative">
+
+    <div class="bg-pattern-orange"></div>
+
+    <nav class="fixed w-full z-50 header-gradient border-b border-orange-500/30 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center cursor-pointer">
+                    <a href="index.html">
+                        <img src="Logo-Branca.png" alt="Carnelian Logo" class="h-8 md:h-10 hover:opacity-90 transition">
+                    </a>
+                </div>
+
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home"
+                            class="text-white font-bold px-3 py-2 text-sm uppercase tracking-wide hover:opacity-80 transition">Início</a>
+                        <a href="#sobre"
+                            class="text-white/90 hover:text-white px-3 py-2 text-sm font-medium transition">Sobre</a>
+                        <a href="#conquistas"
+                            class="text-white/90 hover:text-white px-3 py-2 text-sm font-medium transition">Conquistas</a>
+                        <a href="#time"
+                            class="text-white/90 hover:text-white px-3 py-2 text-sm font-medium transition">Time</a>
+                        <a href="parceiro.html"
+                            class="text-white/90 hover:text-white px-3 py-2 text-sm font-medium transition border border-white/30 hover:bg-white/10">Seja
+                            Parceiro</a>
+                        <a href="stemracing.html"
+                            class="bg-white text-[#ff7f00] px-4 py-2 font-bold text-sm hover:bg-gray-100 transition btn-sharp">STEM
+                            Racing</a>
+                    </div>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-white hover:text-gray-200 focus:outline-none">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-[#ff7f00] border-t border-white/20 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="#home" class="block text-white font-bold px-3 py-3 text-lg border-b border-white/10">Início</a>
+                <a href="#sobre" class="block text-white hover:bg-white/10 px-3 py-3 text-lg font-medium">Sobre</a>
+                <a href="#conquistas"
+                    class="block text-white hover:bg-white/10 px-3 py-3 text-lg font-medium">Conquistas</a>
+                <a href="#time" class="block text-white hover:bg-white/10 px-3 py-3 text-lg font-medium">Time</a>
+                <a href="parceiro.html"
+                    class="block text-white hover:bg-white/10 px-3 py-3 text-lg font-medium bg-white/10">Seja
+                    Parceiro</a>
+                <a href="stemracing.html" class="block text-white font-bold bg-white/20 px-3 py-3 text-lg mt-2">STEM
+                    Racing</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="nossos-links" class="py-24 relative">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-1 gap-8">
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm h-32 partner-logo border-t-2 border-[#ff7f00] flex items-center justify-center">
+                    <a href="https://instagram.com/carnelianteam" target="_blank"
+                        class="font-bold text-2xl flex items-center gap-3">
+                        <i data-lucide="camera" class="w-8 h-8"></i>
+                        <span>INSTAGRAM</span>
+                    </a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm h-32 partner-logo border-t-2 border-[#ff7f00] flex items-center justify-center">
+                    <a href="https://www.tiktok.com/@carnelianteam" target="_blank"
+                        class="font-bold text-2xl flex items-center gap-3">
+                        <i data-lucide="video" class="w-8 h-8"></i>
+                        <span>TIKTOK</span>
+                    </a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm h-32 partner-logo border-t-2 border-[#ff7f00] flex items-center justify-center">
+                    <a href="https://heyzine.com/flip-book/4cf03fd192.html#page/1" target="_blank"
+                        class="font-bold text-2xl flex items-center gap-3">
+                        <i data-lucide="book-open" class="w-8 h-8"></i>
+                        <span>PORTFÓLIO DE APRESENTAÇÃO</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="PARCEIROS" class="py-6 relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold text-[#070707] mb-4 uppercase">PARCEIROS</h2>
+                <div class="w-20 section-divider mx-auto"></div>
+            </div>
+        </div>
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-2 gap-8">
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-center h-32 partner-logo border-t-2 border-[#ff7f00]">
+                    <a href="https://optacb.com.br/" target="_blank"><img src="patrocinadores/optaprotecaoveicular.png"
+                            alt="OPTA PROTECAO VEICULAR - CARNELIAN ESCUDERIA - STEM RACING - SEGURO"
+                            class="max-h-40"></a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-center h-32 partner-logo border-t-2 border-[#ff7f00]">
+                    <a href="https://heringer.eng.br/" target="_blank"><img src="patrocinadores/heringer.png"
+                            alt="HERINGER - CARNELIAN ESCUDERIA - STEM RACING - CARROCERIAS" class="max-h-10"></a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-center h-32 partner-logo border-t-2 border-[#ff7f00]">
+                    <a href="https://www.fiemg.com.br/regional-rio-doce/unidades/escola-sesi-governador-valadares/"
+                        target="_blank"><img src="patrocinadores/Sesi.png"
+                            alt="SESI - CARNELIAN ESCUDERIA - STEM RACING" class="max-h-10"></a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-center h-32 partner-logo border-t-2 border-[#ff7f00]">
+                    <a href="https://www.fiemg.com.br/unidades/senai-governador-valadares-cfp-luiz-chaves/"
+                        target="_blank"><img src="patrocinadores/senai.png"
+                            alt="SENAI - CARNELIAN ESCUDERIA - STEM RACING" class="max-h-10"></a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-center h-32 partner-logo border-t-2 border-[#ff7f00]">
+                    <a href="https://www.instagram.com/beebilinguebrasil/" target="_blank"><img
+                            src="patrocinadores/beebilingue.png" alt="BEE BILINGUE - CARNELIAN ESCUDERIA - STEM RACING"
+                            class="max-h-20"></a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-center h-32 partner-logo border-t-2 border-[#ff7f00]">
+                    <a href="https://www.instagram.com/criartelasergv/" target="_blank"><img
+                            src="patrocinadores/criartelaser.png" alt="CRIARTELASER - CARNELIAN ESCUDERIA - STEM RACING"
+                            class="max-h-20"></a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-center h-32 partner-logo border-t-2 border-[#ff7f00]">
+                    <a href="https://www.instagram.com/oficina.mesquita/" target="_blank"><img
+                            src="patrocinadores/mesquita.png" alt="CRIARTELASER - CARNELIAN ESCUDERIA - STEM RACING"
+                            class="max-h-10"></a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-center h-32 partner-logo border-t-2 border-[#ff7f00]">
+                    <a href="https://www.esss.com/" target="_blank"><img src="patrocinadores/ess.png"
+                            alt="ESSS - CARNELIAN ESCUDERIA - STEM RACING" class="max-h-10"></a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-center h-32 partner-logo border-t-2 border-[#ff7f00]">
+                    <a href="https://www.ansys.com/" target="_blank"><img src="patrocinadores/ANSYS_logo.png"
+                            alt="ANSYS - CARNELIAN ESCUDERIA - STEM RACING" class="max-h-10"></a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-center h-32 partner-logo border-t-2 border-[#ff7f00]">
+                    <a href="https://robonuvem.com.br/" target="_blank"><img src="patrocinadores/robonuvemvetor.png"
+                            alt="ROBONUVEM - CARNELIAN ESCUDERIA - STEM RACING" class="max-h-20"></a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-center h-32 partner-logo border-t-2 border-[#ff7f00]">
+                    <a href="https://www.instagram.com/brindoobrindes/" target="_blank"><img
+                            src="patrocinadores/brindoo.png" alt="BRINDOO - CARNELIAN ESCUDERIA - STEM RACING"
+                            class="max-h-10"></a>
+                </div>
+                <div
+                    class="bg-white p-4 rounded-lg shadow-sm flex items-center justify-center h-32 partner-logo border-t-2 border-[#ff7f00]">
+                    <a href="https://www.senai.portaldaindustria.com.br/worldskills" target="_blank"><img
+                            src="patrocinadores/worldskils.png" alt="WORLDSKILLS - CARNELIAN ESCUDERIA - STEM RACING"
+                            class="max-h-20"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#070707] text-white py-16 border-t-4 border-[#ff7f00] relative z-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div>
+                    <img src="Logo-Branca.png" alt="Carnelian" class="h-8 mb-6">
+                    <p class="text-gray-500 text-sm leading-relaxed">Carnelian Escuderia.<br>SESI Governador Valadares,
+                        MG.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-[#ff7f00] uppercase">Navegação</h4>
+                    <ul class="space-y-2 text-gray-500 text-sm">
+                        <li><a href="#home" class="hover:text-white transition">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-white transition">Sobre</a></li>
+                        <li><a href="#time" class="hover:text-white transition">Time</a></li>
+                        <li><a href="parceiro.html" class="hover:text-white transition font-bold text-[#ff7f00]">Seja
+                                Parceiro</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-[#ff7f00] uppercase">Redes</h4>
+                    <div class="flex space-x-4">
+                        <a href="https://instagram.com/carnelianteam" target="_blank"
+                            class="text-gray-500 hover:text-[#ff7f00] transition transform hover:scale-110"><i
+                                data-lucide="instagram"></i></a>
+                        <a href="https://tiktok.com/@carnelianteam" target="_blank"
+                            class="text-gray-500 hover:text-[#ff7f00] transition transform hover:scale-110"><i
+                                data-lucide="video"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="border-t border-gray-900 mt-12 pt-8 text-center text-gray-700 text-xs uppercase tracking-widest">
+                &copy; 2026 Carnelian Escuderia. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => { menu.classList.toggle('hidden'); });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                menu.classList.add('hidden');
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                    window.scrollTo({ top: offsetPosition, behavior: "smooth" });
+                }
+            });
+        });
+
+        const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+
+</html>
